@@ -1,0 +1,5 @@
+{
+  "name": "MedSynth AI Research Assistant",
+  "description": "An AI-powered research assistant that searches multiple academic databases (PubMed, OpenAlex, Semantic Scholar) for medical and scientific papers, then generates a structured, evidence-based synthesis using the Gemini API.",
+  "requestFramePermissions": []
+}
